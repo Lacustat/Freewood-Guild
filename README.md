@@ -1,6 +1,6 @@
 # Freewood Guild
 
-**English · Deutsch** — Author: Lacustat · Version 0.12.0 · Interface 16001 (World of Warcraft: Forever)
+**English · Deutsch** — Author: Lacustat · Version 0.13.0 · Interface 16001 (World of Warcraft: Forever)
 
 ## Contents · Inhalt
 - [English](#english)
@@ -69,6 +69,7 @@ Everything your guild rank allows, right in the addon; the buttons only appear w
 
 ### Instances and guild achievements
 - Overview of all dungeons and raids with their bosses; hover a boss to see who in the guild has killed it, with a filter per player.
+- Raid attunements and keys: with Freewood Codex every member shares how far they are (Onyxia, Molten Core, Blackwing Lair, Ahn'Qiraj, Naxxramas, dungeon keys); shown in the Codex Handbook under "Raids & keys".
 - Guild achievements: the guild collects points, for example when at least 3 guild members in one group defeat the last boss of a dungeon. Over 120 achievements in categories such as bosses, guild knowledge, members, levels, professions, recipes, time and variety.
 
 ### Map and name plates
@@ -128,6 +129,7 @@ Alles, was dein Gildenrang erlaubt, direkt im Addon; die Knöpfe erscheinen nur,
 
 ### Instanzen und Gilden-Erfolge
 - Übersicht aller Dungeons und Schlachtzüge mit ihren Bossen; mit der Maus über einem Boss siehst du, wer in der Gilde ihn besiegt hat, mit Filter je Spieler.
+- Raid-Zugänge und Schlüssel: mit Freewood Codex teilt jedes Mitglied, wie weit es ist (Onyxia, Geschmolzener Kern, Pechschwingenhort, Ahn'Qiraj, Naxxramas, Dungeon-Schlüssel); zu sehen im Handbuch des Codex unter „Raids & Schlüssel“.
 - Gilden-Erfolge: Die Gilde sammelt Punkte, zum Beispiel wenn mindestens 3 Gildenmitglieder in einer Gruppe den Endboss eines Dungeons besiegen. Über 120 Erfolge in Kategorien wie Bosse, Gildenwissen, Mitglieder, Stufen, Berufe, Rezepte, Zeit und Vielfalt.
 
 ### Karte und Namensplaketten

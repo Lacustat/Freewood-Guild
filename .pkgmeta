@@ -1,0 +1,5 @@
+package-as: Freewood-Guild
+
+ignore:
+  - tests
+  - CHANGELOG.md
